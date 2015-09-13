@@ -16,11 +16,10 @@ git config --global push.default simple
 
 Обычно, сперва создается удаленный репозиторий, а затем этот репозиторий клонируется на компьютер. Однако ничего не мешает подключить уже существующий локальный репозитоий к удаленному.
 
-Далее будут рассмотрены три способа создания репозитория:
+Далее будут рассмотрены два способа создания репозитория:
 
 * [C помощью веб-интерфейса GitHub](https://github.com/melnikf/teaching/wiki/%D0%A0%D0%B0%D0%B1%D0%BE%D1%82%D0%B0-%D1%81-GitHub#c-%D0%BF%D0%BE%D0%BC%D0%BE%D1%89%D1%8C%D1%8E-%D0%B2%D0%B5%D0%B1-%D0%B8%D0%BD%D1%82%D0%B5%D1%80%D1%84%D0%B5%D0%B9%D1%81%D0%B0-github)
 * [C помощью GitHub Desktop](https://github.com/melnikf/teaching/wiki/%D0%A0%D0%B0%D0%B1%D0%BE%D1%82%D0%B0-%D1%81-GitHub#c-%D0%BF%D0%BE%D0%BC%D0%BE%D1%89%D1%8C%D1%8E-github-desktop)
-* [C помощью GitHub Extension for Visual Studio](https://github.com/melnikf/teaching/wiki/%D0%A0%D0%B0%D0%B1%D0%BE%D1%82%D0%B0-%D1%81-GitHub#c-%D0%BF%D0%BE%D0%BC%D0%BE%D1%89%D1%8C%D1%8E-github-extension-for-visual-studio)
 
 ## C помощью веб-интерфейса GitHub
 
@@ -68,6 +67,31 @@ git clone https://github.com/myname/myrepo.git
 
 ![screen-2](https://raw.githubusercontent.com/melnikf/teaching/master/sreens/github-desk-2.png)
 
-Теперь можно создать новое решение в каталоге репозитория и добавить проект.
+После нажатия на кнопку __Create Repository__ будет создан новый репозиторий. Теперь можно создать новое решение в каталоге репозитория и добавить проект.
 
-## C помощью GitHub Extension for Visual Studio
+# Фиксация изменений
+
+После создания решения, проекта и выполнения задания необходимо зафиксировать изменения и синхронизировать локальный и удаленный репозиторий.
+
+Далее будут рассмотрены два способа фиксации изменений:
+
+* [C помощью Git Bash](https://github.com/melnikf/teaching/wiki/%D0%A0%D0%B0%D0%B1%D0%BE%D1%82%D0%B0-%D1%81-GitHub#c-%D0%BF%D0%BE%D0%BC%D0%BE%D1%89%D1%8C%D1%8E-%D0%B2%D0%B5%D0%B1-%D0%B8%D0%BD%D1%82%D0%B5%D1%80%D1%84%D0%B5%D0%B9%D1%81%D0%B0-github)
+* [C помощью GitHub Desktop](https://github.com/melnikf/teaching/wiki/%D0%A0%D0%B0%D0%B1%D0%BE%D1%82%D0%B0-%D1%81-GitHub#c-%D0%BF%D0%BE%D0%BC%D0%BE%D1%89%D1%8C%D1%8E-github-desktop)
+
+## C помощью Git Bash
+
+Необходимо запустить Git Bash выполнить следующие команды:
+
+```
+cd /c/Sources/myrepo/
+git pull
+git add .
+git commit -m "Краткое сообщение, описывющее изменения"
+git push
+```
+
+## C помощью GitHub Desktop
+
+Необходимо запустить GitHub Desktop, выбрать нужный репозиторий, на графе выбрать последний узел (самый правый), ввести необходимые данные и нажать __Commit to master__.
+
+![screen-1](https://raw.githubusercontent.com/melnikf/teaching/master/sreens/github-desk-3.png)
