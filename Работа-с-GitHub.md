@@ -2,11 +2,47 @@
 
 Сперва необходимо установить [git](http://git-scm.com/download/win) и, по желанию, графический клиент, например [GitHub Desktop](https://desktop.github.com/) или [GitHub Extension for Visual Studio](https://visualstudio.github.com/). После установки необходимых инструментов нужно зарегистрироваться на [GitHub](https://github.com).
 
+После установки git, необходимо запустить Git Bash, который устанавливается вместе с git, и выполнить следующие команды:
+
+```
+git config --global user.name "Имя и Фамилия"
+git config --global user.email "Адрес электронной почты"
+git config --global push.default simple
+```
+
+> Не забывайте про кавычки!
+
 # Создание репозитория
 
-
+Обычно, сперва создается удаленный репозиторий, а затем этот репозиторий клонируется на компьютер. Однако ничего не мешает подключить уже существующий локальный репозитоий к удаленному.
 
 ## C помощью веб-интерфейса GitHub
+
+После логина открывается стандартная страница (см. скриншот). Для создания нового репозитория нужно нажать на ссылку __Create repository__ или зеленую кнопку с надписью __New repository__.
+
+![screen-1](https://raw.githubusercontent.com/melnikf/teaching/master/sreens/github-1.png)
+
+На новой странице указывются настройки репозитория:
+* Repository name - имя репозитория, например _melnik-oop_
+* Description - описание репозитория (необязательно)
+* Прочие настройки - выставить как на скриншоте.
+
+![screen-2](https://raw.githubusercontent.com/melnikf/teaching/master/sreens/github-2.png)
+
+После нажатия на кнопку __Create Repository__ откроется заглавная страница нового репозитория (см. скриншот). Справа внизу можно увидеть поле __HTTPS clone URL__ со ссылкой на этот репозиторий. Эту ссылку можно использовать для клонирования репозитория на компьютер.
+
+![screen-3](https://raw.githubusercontent.com/melnikf/teaching/master/sreens/github-3.png)
+
+После того, как репозиторий готов, нужно создать каталог на компьютере, где предполагается его сохранить, например, C:\Sources\myrepo\, и клонировать репозиторий. Для этого необходимо запустить Git Bash и выполнить следующие команды:
+
+```
+cd /c/Sources/myrepo/
+git clone https://github.com/myname/myrepo.git
+```
+
+> Не забудьте заменить ссылку из примера ссылкой на свой репозиторий.
+
+После клонирования можно создать новое решение в каталоге C:\Sources\myrepo\ и добавить проект.
 
 ## C помощью GitHub Desktop
 
