@@ -75,8 +75,8 @@ git clone https://github.com/myname/myrepo.git
 
 Далее будут рассмотрены два способа фиксации изменений:
 
-* [C помощью Git Bash](https://github.com/melnikf/teaching/wiki/%D0%A0%D0%B0%D0%B1%D0%BE%D1%82%D0%B0-%D1%81-GitHub#c-%D0%BF%D0%BE%D0%BC%D0%BE%D1%89%D1%8C%D1%8E-%D0%B2%D0%B5%D0%B1-%D0%B8%D0%BD%D1%82%D0%B5%D1%80%D1%84%D0%B5%D0%B9%D1%81%D0%B0-github)
-* [C помощью GitHub Desktop](https://github.com/melnikf/teaching/wiki/%D0%A0%D0%B0%D0%B1%D0%BE%D1%82%D0%B0-%D1%81-GitHub#c-%D0%BF%D0%BE%D0%BC%D0%BE%D1%89%D1%8C%D1%8E-github-desktop)
+* [C помощью Git Bash](https://github.com/melnikf/teaching/wiki/%D0%A0%D0%B0%D0%B1%D0%BE%D1%82%D0%B0-%D1%81-GitHub#c-%D0%BF%D0%BE%D0%BC%D0%BE%D1%89%D1%8C%D1%8E-git-bash)
+* [C помощью GitHub Desktop](https://github.com/melnikf/teaching/wiki/%D0%A0%D0%B0%D0%B1%D0%BE%D1%82%D0%B0-%D1%81-GitHub#c-%D0%BF%D0%BE%D0%BC%D0%BE%D1%89%D1%8C%D1%8E-github-desktop-1)
 
 ## C помощью Git Bash
 
