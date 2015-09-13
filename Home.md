@@ -47,7 +47,7 @@
 ### Содержание отчета
 > Студенты, которые __не используют__ GitHub, включают в отчет пункты, помеченные *.
 
-1. титульный лист по [образцу](https://drive.bitcasa.com/send/zA9Xrjkx-MfxPRwC-LstTpDcMDcT4mj2NeV1tGQq2aio)
+1. титульный лист по [образцу](https://github.com/melnikf/teaching/blob/master/docs/title.pdf)
 2. полный текст задания*
 3. диаграмма классов
 4. ссылка на репозиторий GitHub
@@ -58,4 +58,4 @@
 
 -----
 
-Все необходимые документы можно найти [здесь](https://drive.bitcasa.com/send/lRfc25l27YvC-I-ICJM91LsHlzqQTdnLUMNEh5W8XRwc).
+Все необходимые документы можно найти [здесь](https://github.com/melnikf/teaching/tree/master/docs).
