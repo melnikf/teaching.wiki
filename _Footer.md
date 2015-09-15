@@ -1,0 +1,1 @@
+Все необходимые документы можно найти [здесь](https://github.com/melnikf/teaching/tree/master/docs).
