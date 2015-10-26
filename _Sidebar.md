@@ -6,7 +6,7 @@
 
 [Руководство по GitHub](https://github.com/melnikf/teaching/wiki/GitHub)
 
-## Паттерны
+#### Паттерны
 
 [Адаптер](https://github.com/melnikf/teaching/wiki/Home)
 [Прокси](https://github.com/melnikf/teaching/wiki/Home)
