@@ -4,7 +4,7 @@
 
 Определить интерфейс
 ```
-interface IGreeter
+internal interface IGreeter
 {
     string SayHello();
 }
@@ -20,7 +20,7 @@ interface IGreeter
 
 Определить класс
 ```
-internlal class NumPrinter
+internal class NumPrinter
 {
     private int n;
 
