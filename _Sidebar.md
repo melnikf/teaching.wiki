@@ -8,7 +8,7 @@
 
 #### Паттерны
 
-[Адаптер](https://github.com/melnikf/teaching/wiki/Home)
-[Прокси](https://github.com/melnikf/teaching/wiki/Home)
-[Состояние](https://github.com/melnikf/teaching/wiki/Home)
-[Стратегия](https://github.com/melnikf/teaching/wiki/Home)
+* [Адаптер](https://github.com/melnikf/teaching/wiki/Home)
+* [Прокси](https://github.com/melnikf/teaching/wiki/Home)
+* [Состояние](https://github.com/melnikf/teaching/wiki/Home)
+* [Стратегия](https://github.com/melnikf/teaching/wiki/Home)
