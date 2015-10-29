@@ -17,4 +17,4 @@
 
 ## Диаграмма классов
 
-![diagram_proxy](http://www.dofactory.com/images/diagrams/net/proxy.gif)
+![diagram_proxy](https://raw.githubusercontent.com/melnikf/teaching/master/diagrams/proxy.png)
