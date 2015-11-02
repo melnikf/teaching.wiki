@@ -12,3 +12,5 @@
 * [Прокси](https://github.com/melnikf/teaching/wiki/P_Proxy)
 * [Состояние](https://github.com/melnikf/teaching/wiki/P_State)
 * [Стратегия](https://github.com/melnikf/teaching/wiki/P_Strategy)
+* Декоратор
+* Приспособленец
