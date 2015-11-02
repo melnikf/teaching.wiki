@@ -3,6 +3,7 @@
 * [Практическая работа 1](https://github.com/melnikf/teaching/wiki/Practice_1)
 * [Практическая работа 2](https://github.com/melnikf/teaching/wiki/Practice_2)
 * [Практическая работа 3](https://github.com/melnikf/teaching/wiki/Practice_3)
+* [Практическая работа 4](https://github.com/melnikf/teaching/wiki/Practice_4)
 
 [Руководство по GitHub](https://github.com/melnikf/teaching/wiki/GitHub)
 
@@ -12,5 +13,5 @@
 * [Прокси](https://github.com/melnikf/teaching/wiki/P_Proxy)
 * [Состояние](https://github.com/melnikf/teaching/wiki/P_State)
 * [Стратегия](https://github.com/melnikf/teaching/wiki/P_Strategy)
-* Декоратор
-* Приспособленец
+* [Декоратор](https://github.com/melnikf/teaching/wiki/P_Decorator)
+* [Приспособленец](https://github.com/melnikf/teaching/wiki/P_Flyweight)
