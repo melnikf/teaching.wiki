@@ -17,12 +17,12 @@
 
 #### Flyweight
 
-#### SharedConcreteFlyweight
+#### SharedFlyweight
 
-#### UnsharedConcreteFlyweight
+#### UnsharedFlyweight
 
 #### FlyweightFactory
 
 #### Client
 
-> Если в роли SharedConcreteFlyweight выступает только один класс, то могут не понадобиться классы, исполняющие роль AbstractFlyWeight или UnsharedConcreteFlyweight.
+> Если в роли SharedFlyweight выступает только один класс, то могут не понадобиться классы, исполняющие роль FlyWeight или UnsharedFlyweight.
