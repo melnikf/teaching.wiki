@@ -15,3 +15,4 @@
 * [Стратегия](https://github.com/melnikf/teaching/wiki/P_Strategy)
 * [Декоратор](https://github.com/melnikf/teaching/wiki/P_Decorator)
 * [Приспособленец](https://github.com/melnikf/teaching/wiki/P_Flyweight)
+* [Мост](https://github.com/melnikf/teaching/wiki/P_Bridge)
