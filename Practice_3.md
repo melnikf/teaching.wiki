@@ -6,7 +6,7 @@
 ```
 public interface IGreeter
 {
-    void SayHello(); // вывод приветствия на консоль
+    void SayHello(); // выводит приветствие на консоль
 }
 ```
 
