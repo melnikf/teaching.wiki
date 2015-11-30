@@ -11,8 +11,8 @@ interface IconWindow : Window {}
 class XIconWindow : XWindow, IconWindow {}
 class WaylandIconWindow : WaylandWindow, IconWindow {}
 interface ModalWindow : Window {}
-class XModalWIndow : XWindow, TransientWindow {}
-class WaylandModalWindow : WaylandWindow, TransientWindow {}
+class XModalWIndow : XWindow, ModalWindow {}
+class WaylandModalWindow : WaylandWindow, ModalWindow {}
 ```
 
 Определить класс MessageSender:
