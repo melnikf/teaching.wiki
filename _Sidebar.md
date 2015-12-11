@@ -25,4 +25,4 @@
 1. [Декоратор](https://github.com/melnikf/teaching/wiki/P_Decorator)
 1. [Строитель](https://github.com/melnikf/teaching/wiki/P_Builder)
 1. [Одиночка](https://github.com/melnikf/teaching/wiki/P_Singleton)
-1. [Цепочка обязанностей](https://github.com/melnikf/teaching/wiki/P_Chain_of_Responsibility)
+1. [Цепочка обязанностей](https://github.com/melnikf/teaching/wiki/P_CoR)
