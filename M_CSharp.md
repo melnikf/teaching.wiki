@@ -18,3 +18,4 @@
 ## Практические занятия
 - [Лабораторная работа 1. Разработка графического интерфейса.](https://github.com/melnikf/teaching/wiki/Practice_1_1)
 - [Лабораторная работа 2. Классы и структуры.](https://github.com/melnikf/teaching/wiki/Practice_1_2)
+- [Лабораторная работа 3. Наследование.](https://github.com/melnikf/teaching/wiki/Practice_1_3)
