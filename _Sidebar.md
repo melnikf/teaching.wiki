@@ -1,6 +1,9 @@
 ## [Главная страница](https://github.com/melnikf/teaching/wiki/Home)
 
-[Руководство по GitHub](https://github.com/melnikf/teaching/wiki/GitHub)
+## Курсы
+
+- [Основы языка C♯] (https://github.com/melnikf/teaching/wiki/M_CSharp)
+- [Объектно-ориентированное программирование](https://github.com/melnikf/teaching/wiki/M_OOP)
 
 #### Паттерны
 
@@ -16,3 +19,5 @@
 1. [Строитель](https://github.com/melnikf/teaching/wiki/P_Builder)
 1. [Одиночка](https://github.com/melnikf/teaching/wiki/P_Singleton)
 1. [Цепочка обязанностей](https://github.com/melnikf/teaching/wiki/P_CoR)
+
+[Руководство по GitHub](https://github.com/melnikf/teaching/wiki/GitHub)
