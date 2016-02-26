@@ -58,6 +58,7 @@ public interface IMovable
     void MoveLeft();
     void MoveRight();
 }
+```
 
 Определить класс __MovablePoint__, обозначающий точку и _реализующий_ интерфейс __IMovable__, который имеет:
 
