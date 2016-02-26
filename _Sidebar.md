@@ -18,6 +18,6 @@
 1. [Decorator](https://github.com/melnikf/teaching/wiki/P_Decorator)
 1. [Builder](https://github.com/melnikf/teaching/wiki/P_Builder)
 1. [Singleton](https://github.com/melnikf/teaching/wiki/P_Singleton)
-1. [CoF](https://github.com/melnikf/teaching/wiki/P_CoR)
+1. [CoR](https://github.com/melnikf/teaching/wiki/P_CoR)
 
 [Руководство по GitHub](https://github.com/melnikf/teaching/wiki/GitHub)
