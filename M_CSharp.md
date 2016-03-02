@@ -19,6 +19,7 @@
 - [Лабораторная работа 1. Разработка графического интерфейса.](https://github.com/melnikf/teaching/wiki/Practice_1_1)
 - [Лабораторная работа 2. Классы и структуры.](https://github.com/melnikf/teaching/wiki/Practice_1_2)
 - [Лабораторная работа 3. Наследование.](https://github.com/melnikf/teaching/wiki/Practice_1_3)
+- [Лабораторная работа 4. Полиморфизм.](https://github.com/melnikf/teaching/wiki/Practice_1_4)
 
 ## Индивидуальные задания
 - [Задание 1. Симуляция дорожного движения.](https://github.com/melnikf/teaching/wiki/Practice_1_A1)
