@@ -46,6 +46,8 @@ private List<Bike> CreateBikes()
     bikes.Add(new Bicycle(22, 16, 1));
     bikes.Add(new MountainBike(20, 10, 5, "Двойная"));
     bikes.Add(new RoadBike(40, 24, 8, 21));
+
+    return bikes;
 }
 
 private void TestBikes()
