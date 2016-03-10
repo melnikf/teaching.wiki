@@ -63,4 +63,60 @@ public interface IResizable
 - открытый конструктор с параметрами, инициализирующий поля указанными значениями;
 - абстрактный открытый метод void Draw без параметров.
 
-Определить классы __CircleTool__, __RectangleTool__, __SquareTool__, __FillTool__, наследующие класс __DrawTool__ дополнить их необходимыми полями и свойствами, определить конструкторы с параметрами и без параметров, реализовать все нереализованные методы. Реализация метода Draw должна добавлять в связанный объект __Canvas__ подходящую для конкретного инструмента фигуру.
+Определить классы __CircleTool__, __RectangleTool__, __SquareTool__, __FillTool__, наследующие класс __DrawTool__ дополнить их необходимыми полями и свойствами, определить конструкторы с параметрами и без параметров, реализовать все нереализованные методы.
+
+> Реализация метода Draw должна добавлять в связанный объект __Canvas__ подходящую для конкретного инструмента фигуру.
+
+В класс главной формы приложения (MainForm по умолчанию) добавить метод:
+```
+private void TestShapes()
+{
+    string tmp = "";
+
+    Shape shape1 = new Shape();
+    Shape shape2 = new Circle();
+    Shape shape3 = new Rectangle();
+    
+    tmp = shape1.GetDescription();
+    tmp = shape2.GetDescription();
+    tmp = shape3.GetDescription();
+
+    Shape shape4 = new Circle();
+    Shape shape5 = newRectangle();
+
+    tmp = shape4.GetDescription();
+    tmp = shape5.GetDescription();
+
+    shape5.Resize(0.5F);
+    ((IResizable)shape5).Resize(0.5F);
+
+    RoadBike rbike1 = new RoadBike();
+
+    tmp = mbike1.GetDescription();
+    tmp = rbike1.GetDescription();
+
+    Bike bike1 = new Bike();
+    Bike bike2 = new MountainBike();
+    Bike bike3 = new RoadBike();
+
+    tmp = bike1.GetDescription();
+    tmp = bike2.GetDescription();
+    tmp = bike3.GetDescription();
+
+    MountainBike mbike2 = (MountainBike)bike2;
+    RoadBike rbike2 = (RoadBike)bike3;
+    MountainBike mbike3 = (MountainBike)bike3;
+    RoadBike rbike3 = (RoadBike)bike2;
+
+    tmp = mbike2.GetDescription();
+    tmp = rbike2.GetDescription();
+    tmp = mbike3.GetDescription();
+    tmp = rbike3.GetDescription();
+}
+```
+Исправить и объяснить ошибки в этом методе. Объяснить, почему переменная tmp принимает те или иные значения.
+
+На главной форме приложения создать:
+- поле для отображения списка фигур, добавленных на полотно;
+- поле для выбора инструмента для создания фигуры;
+- кнопку, добавляющую в список фигуру, нарисованную выбранным инструментом.
