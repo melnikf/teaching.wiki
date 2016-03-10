@@ -89,29 +89,22 @@ private void TestShapes()
 
     shape5.Resize(0.5F);
     ((IResizable)shape5).Resize(0.5F);
+    ((Circle)shape5).Resize(0.5F);
+    ((Rectangle)shape5).Resize(0.5F);
+    
+    DrawTool tool = new RectangleTool();
 
-    RoadBike rbike1 = new RoadBike();
+    tmp = tool.GetDescription();
+    tmp = tool.GetShortDescription();
 
-    tmp = mbike1.GetDescription();
-    tmp = rbike1.GetDescription();
+    IDescribable d1 = tool;
+    IShortDescribable d2 = tool;
 
-    Bike bike1 = new Bike();
-    Bike bike2 = new MountainBike();
-    Bike bike3 = new RoadBike();
+    tmp = d1.GetDescription();
+    tmp = d1.GetShortDescription();
 
-    tmp = bike1.GetDescription();
-    tmp = bike2.GetDescription();
-    tmp = bike3.GetDescription();
-
-    MountainBike mbike2 = (MountainBike)bike2;
-    RoadBike rbike2 = (RoadBike)bike3;
-    MountainBike mbike3 = (MountainBike)bike3;
-    RoadBike rbike3 = (RoadBike)bike2;
-
-    tmp = mbike2.GetDescription();
-    tmp = rbike2.GetDescription();
-    tmp = mbike3.GetDescription();
-    tmp = rbike3.GetDescription();
+    tmp = d2.GetDescription();
+    tmp = d2.GetShortDescription();
 }
 ```
 Исправить и объяснить ошибки в этом методе. Объяснить, почему переменная tmp принимает те или иные значения.
