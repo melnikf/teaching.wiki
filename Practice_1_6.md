@@ -54,7 +54,7 @@ class ObjectSorter
 ```
 class IntSorter
 {
-    // неуниверсальная сортировка, сильная типизация
+    // не универсальная сортировка, сильная типизация
 
     private void Swap(int[] arr, int s, int t)
     {
