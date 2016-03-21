@@ -22,6 +22,8 @@
 - [Лабораторная работа 4. Полиморфизм.](https://github.com/melnikf/teaching/wiki/Practice_1_4)
 - [Лабораторная работа 5. Абстрактные классы и интерфейсы.](https://github.com/melnikf/teaching/wiki/Practice_1_5)
 - [Лабораторная работа 6. Обобщенное программирование.](https://github.com/melnikf/teaching/wiki/Practice_1_6)
+- [Лабораторная работа 7. Потоки.](https://github.com/melnikf/teaching/wiki/Practice_1_7)
+- [Лабораторная работа 8. Делегаты и события.](https://github.com/melnikf/teaching/wiki/Practice_1_8)
 
 ## Индивидуальные задания
 - [Задание 1. Симуляция дорожного движения.](https://github.com/melnikf/teaching/wiki/Practice_1_A1)
