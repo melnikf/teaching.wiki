@@ -17,7 +17,7 @@
 > Первая строка содержит номера, а вторая - данные, привязанные к этим номерам. Вместо номеров можно использовать имена.
 
 #### Примерный вид интерфейса
-![app_ui_example](https://raw.githubusercontent.com/melnikf/teaching/master/images/graphics.png)
+![app_ui_example](https://raw.githubusercontent.com/melnikf/teaching/master/images/ui_example.png)
 
 #### Требования к приложению
 - если файл содержит поврежденные или неполные данные, программа должна сообщать пользователю об ошибке;
