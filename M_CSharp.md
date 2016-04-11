@@ -24,6 +24,8 @@
 - [Лабораторная работа 6. Обобщенное программирование.](https://github.com/melnikf/teaching/wiki/Practice_1_6)
 - [Лабораторная работа 7. Потоки.](https://github.com/melnikf/teaching/wiki/Practice_1_7)
 - [Лабораторная работа 8. Делегаты и события.](https://github.com/melnikf/teaching/wiki/Practice_1_8)
+- [Лабораторная работа 9. Программирование графики.](https://github.com/melnikf/teaching/wiki/Practice_1_9)
+- [Лабораторная работа 10. Создание элемента управления.](https://github.com/melnikf/teaching/wiki/Practice_1_10)
 
 ## Индивидуальные задания
 - [Задание 1. Симуляция дорожного движения.](https://github.com/melnikf/teaching/wiki/Practice_1_A1)
